@@ -45,13 +45,13 @@ SELECT student_name || ' - ' || department AS name_department FROM Students;
 ![image](https://github.com/user-attachments/assets/25881c3c-cc0a-480f-94ef-578fa9f9c1ec)
 
 ## EXPLANATION
-COUNT(): Returns the total number of rows that match a condition.
-SUM(): Calculates the total sum of a numeric column.
-AVG(): Computes the average value of a numeric column.
-MAX(): Finds the highest value in a column.
-MIN(): Finds the lowest value in a column.
-UPPER(): Converts a string to uppercase.
-CONCAT(): Joins two or more strings into a single string (use || for SQLite).
+1. COUNT(): Returns the total number of rows that match a condition.
+2. SUM(): Calculates the total sum of a numeric column.
+3. AVG(): Computes the average value of a numeric column.
+4. MAX(): Finds the highest value in a column.
+5. MIN(): Finds the lowest value in a column.
+6. UPPER(): Converts a string to uppercase.
+7. CONCAT(): Joins two or more strings into a single string (use || for SQLite).
 
 
 
