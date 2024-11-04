@@ -54,7 +54,7 @@ UPDATE Employee SET annual_salary = 95000.00 WHERE full_name = 'jai';
 1. WHERE Clause: Retrieves employees with a salary greater than 60,000.
 2. AND Clause: Retrieves employees who are Software Engineers and earn more than 65,000.
 3. OR Clause: Retrieves employees who are either Data Analysts or HR Managers.
-4. IN Clause: Retrieves employees whose names are Dev, Mukesh, or Dharshan.
+4. IN Clause: Retrieves employees whose names are jai, jana, or vishak.
 5. NOT IN Clause: Retrieves employees whose job description is not Product Manager or HR Manager.
-6. LIKE Clause: Retrieves employees whose names start with the letter 'D'.
-7. ** UPDATE Clause:** Updates the salary of the employee 'Dev' to 75,000
+6. LIKE Clause: Retrieves employees whose names start with the letter 'V'.
+7. ** UPDATE Clause:** Updates the salary of the employee 'jai' to 75,000
